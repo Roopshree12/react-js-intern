@@ -1,0 +1,16 @@
+.app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.phone-front {
+  width: 360px;
+  height: 640px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  overflow: auto;
+  padding: 20px;
+}
